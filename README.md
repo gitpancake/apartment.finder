@@ -1,5 +1,7 @@
 # Nest Finder
 
+> This app is no longer hosted. Clone it and run it yourself.
+
 A full-stack apartment hunting app built with Next.js, Prisma, and PostgreSQL (Supabase). AI-powered listing evaluation, area recommendations, collaborative viewing scheduling, and budget planning.
 
 ## Features
